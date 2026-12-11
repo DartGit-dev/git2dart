@@ -40,7 +40,7 @@ class Blob extends Equatable {
 
   /// Creates a new blob from a [content] string and writes it to ODB.
   ///
-  /// Throws a [LibGit2Error] if error occured.
+  /// Throws a [LibGit2Error] if error occurred.
   static Oid create({required Repository repo, required String content}) {
     return Oid(
       bindings.create(
